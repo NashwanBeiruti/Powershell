@@ -1,3 +1,4 @@
+
 if (!(Get-Module 'GroupPolicy') -or !(Get-Module 'Internal')) {
 	Write-Error 'One or more required modules not loaded';
 	return;
